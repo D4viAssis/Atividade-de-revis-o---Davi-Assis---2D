@@ -1,0 +1,24 @@
+.div1 {
+    background-color: rgb(255, 255, 234);
+    width: 100vw;
+    height: 100vw;
+    display: flex;
+    justify-content: center;
+}
+
+.text1 {
+    color: rgb(255, 255, 255);
+    font-family: "Bricolage Grotesque", sans-serif;
+    display: flex;
+    align-self: start;
+    font-size: 3.5vw;
+    background-color: rgb(82, 65, 46);
+    border: solid black;
+    transition: all 0.3s ease;
+}
+
+.text1:hover {
+    background-color: rgb(255, 255, 255);
+    color: rgb(82, 65, 46);
+    transform: scale(1.1);
+}
